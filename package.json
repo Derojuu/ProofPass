@@ -1,0 +1,14 @@
+{
+  "name": "proofpass",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Privacy-preserving compliance verification on Stellar using Noir zero-knowledge proofs.",
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "start": "pnpm --filter web start",
+    "lint": "pnpm --filter web lint",
+    "circuit:compile": "pnpm --filter web circuit:compile",
+    "circuit:test": "pnpm --filter web circuit:test"
+  }
+}

@@ -1,0 +1,1 @@
+C:\Users\SUKUNA\Desktop\PROJECTS\ProofPass\contracts\verifier\target\wasm32v1-none\release\proofpass_verifier.wasm: C:\Users\SUKUNA\Desktop\PROJECTS\ProofPass\contracts\verifier\src\contract.rs C:\Users\SUKUNA\Desktop\PROJECTS\ProofPass\contracts\verifier\src\lib.rs C:\Users\SUKUNA\Desktop\PROJECTS\ProofPass\contracts\verifier\src\verification_key.rs
