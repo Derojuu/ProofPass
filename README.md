@@ -15,8 +15,7 @@
 - **Live verifier contract (HashScan-equivalent):** https://stellar.expert/explorer/testnet/contract/CBGC3STW2NLLZCSN6JUB5HQNKHPU5XDN7FRAOGU6WQX2NZBI2R3ONFK5
 - **Example on-chain verification transaction:** https://stellar.expert/explorer/testnet/tx/dd3a7229976800b31565b9e37221cb89a0c07f1066182645d179049ab1e956fc
 - **Local prove flow (after `pnpm dev`):** http://localhost:3000/prove
-- **Pitch Deck:** _[link in submission]_
-- **Demo Video:** _[link in submission]_
+- **Demo Video:** https://youtu.be/cTpXPXBmAlg
 
 ---
 
