@@ -1,5 +1,8 @@
 # ProofPass: Privacy-Preserving Compliance Verification on Stellar
 
+
+<img width="1536" height="1024" alt="banner" src="https://github.com/user-attachments/assets/41819ff0-edaa-4db2-89d8-012e6f53d289" />
+
 **Track:** Real-World ZK on Stellar
 
 **Stellar Network:** Testnet
