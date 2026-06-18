@@ -19,6 +19,7 @@
 - **Example on-chain verification transaction:** https://stellar.expert/explorer/testnet/tx/dd3a7229976800b31565b9e37221cb89a0c07f1066182645d179049ab1e956fc
 - **Local prove flow (after `pnpm dev`):** http://localhost:3000/prove
 - **Demo Video:** https://youtu.be/cTpXPXBmAlg
+- **Live URL:** https://proofpass-alpha.vercel.app/
 
 ---
 
